@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-06T13:51:27Z",
+ "generated": "2026-12-06T14:21:29Z",
  "chats": [
   {
    "id": 8837432063,
@@ -109,7 +109,7 @@
     "username": "iamviewjuner"
    },
    "first_seen": "2026-11-28T12:25:52Z",
-   "last_seen": "2026-12-06T13:48:03Z",
+   "last_seen": "2026-12-06T13:57:12Z",
    "status": "active",
    "last_error": ""
   },
