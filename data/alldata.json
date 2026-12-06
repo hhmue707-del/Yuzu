@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-06T01:30:56Z",
+ "generated": "2026-12-06T01:34:42Z",
  "chats": [
   {
    "id": 8837432063,
@@ -24,7 +24,7 @@
     "username": "DeanOfc"
    },
    "first_seen": "2026-11-27T02:24:31Z",
-   "last_seen": "2026-12-06T01:30:21Z",
+   "last_seen": "2026-12-06T01:34:14Z",
    "status": "active",
    "last_error": ""
   },
@@ -109,8 +109,19 @@
     "username": "iamviewjuner"
    },
    "first_seen": "2026-11-28T12:25:52Z",
-   "last_seen": "2026-12-05T15:46:51Z",
+   "last_seen": "2026-12-06T01:32:33Z",
    "status": "active",
+   "last_error": ""
+  },
+  {
+   "id": 8218312010,
+   "type": "private",
+   "title": "Giftia isla",
+   "username": "Giftia_robot_isla",
+   "added_by": {},
+   "first_seen": "2026-12-06T01:34:04Z",
+   "last_seen": "2026-12-06T01:34:04Z",
+   "status": "blocked",
    "last_error": ""
   }
  ],
