@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-07T06:56:02Z",
+ "generated": "2026-12-07T08:23:03Z",
  "chats": [
   {
    "id": 8837432063,
@@ -122,6 +122,17 @@
    "first_seen": "2026-12-06T01:34:04Z",
    "last_seen": "2026-12-06T01:34:04Z",
    "status": "blocked",
+   "last_error": ""
+  },
+  {
+   "id": 8001736665,
+   "type": "private",
+   "title": "Peter Boyd",
+   "username": "",
+   "added_by": {},
+   "first_seen": "2026-12-07T08:23:01Z",
+   "last_seen": "2026-12-07T08:23:01Z",
+   "status": "active",
    "last_error": ""
   }
  ],
