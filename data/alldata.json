@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-08T17:30:38Z",
+ "generated": "2026-12-08T20:54:44Z",
  "chats": [
   {
    "id": 8837432063,
@@ -165,6 +165,17 @@
    "added_by": {},
    "first_seen": "2026-12-08T14:53:33Z",
    "last_seen": "2026-12-08T14:53:33Z",
+   "status": "active",
+   "last_error": ""
+  },
+  {
+   "id": 7552362139,
+   "type": "private",
+   "title": "Sara Hunter",
+   "username": "",
+   "added_by": {},
+   "first_seen": "2026-12-08T20:54:05Z",
+   "last_seen": "2026-12-08T20:54:05Z",
    "status": "active",
    "last_error": ""
   }
