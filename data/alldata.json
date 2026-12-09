@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-09T04:30:15Z",
+ "generated": "2026-12-09T08:51:23Z",
  "chats": [
   {
    "id": 8837432063,
@@ -187,6 +187,17 @@
    "added_by": {},
    "first_seen": "2026-12-09T02:45:33Z",
    "last_seen": "2026-12-09T02:45:33Z",
+   "status": "active",
+   "last_error": ""
+  },
+  {
+   "id": 8039156434,
+   "type": "private",
+   "title": "Antonio Ambrozio",
+   "username": "",
+   "added_by": {},
+   "first_seen": "2026-12-09T08:51:11Z",
+   "last_seen": "2026-12-09T08:51:11Z",
    "status": "active",
    "last_error": ""
   }
