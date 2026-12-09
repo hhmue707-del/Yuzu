@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-09T17:30:05Z",
+ "generated": "2026-12-09T18:39:08Z",
  "chats": [
   {
    "id": 8837432063,
@@ -198,6 +198,17 @@
    "added_by": {},
    "first_seen": "2026-12-09T08:51:11Z",
    "last_seen": "2026-12-09T08:51:11Z",
+   "status": "active",
+   "last_error": ""
+  },
+  {
+   "id": 7726989127,
+   "type": "private",
+   "title": "Kai Rodrigues",
+   "username": "",
+   "added_by": {},
+   "first_seen": "2026-12-09T18:38:59Z",
+   "last_seen": "2026-12-09T18:38:59Z",
    "status": "active",
    "last_error": ""
   }
