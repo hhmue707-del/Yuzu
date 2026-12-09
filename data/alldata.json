@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-09T01:23:22Z",
+ "generated": "2026-12-09T02:45:55Z",
  "chats": [
   {
    "id": 8837432063,
@@ -176,6 +176,17 @@
    "added_by": {},
    "first_seen": "2026-12-08T20:54:05Z",
    "last_seen": "2026-12-08T20:54:05Z",
+   "status": "active",
+   "last_error": ""
+  },
+  {
+   "id": 7764687024,
+   "type": "private",
+   "title": "Charles Richardson",
+   "username": "",
+   "added_by": {},
+   "first_seen": "2026-12-09T02:45:33Z",
+   "last_seen": "2026-12-09T02:45:33Z",
    "status": "active",
    "last_error": ""
   }
