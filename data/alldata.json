@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-13T17:30:13Z",
+ "generated": "2026-12-13T22:41:33Z",
  "chats": [
   {
    "id": 8837432063,
@@ -208,7 +208,7 @@
    "username": "",
    "added_by": {},
    "first_seen": "2026-12-09T18:38:59Z",
-   "last_seen": "2026-12-12T22:21:32Z",
+   "last_seen": "2026-12-13T22:41:09Z",
    "status": "active",
    "last_error": "Message_id_invalid"
   },
